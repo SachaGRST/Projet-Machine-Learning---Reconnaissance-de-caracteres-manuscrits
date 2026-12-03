@@ -1,0 +1,12 @@
+# Dataset (trop lourd pour GitHub)
+gzip/
+
+# Environnement virtuel Python
+.venv/
+
+# Fichiers générés automatiquement
+__pycache__/
+.ipynb_checkpoints/
+
+# Réglages personnels de l'éditeur
+.vscode/
